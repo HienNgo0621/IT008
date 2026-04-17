@@ -1,0 +1,11 @@
+K:\.NET\Winform\2511-1\2511-1\bin\Debug\2511-1.exe.config
+K:\.NET\Winform\2511-1\2511-1\bin\Debug\2511-1.exe
+K:\.NET\Winform\2511-1\2511-1\bin\Debug\2511-1.pdb
+K:\.NET\Winform\2511-1\2511-1\obj\Debug\2511-1.csproj.AssemblyReference.cache
+K:\.NET\Winform\2511-1\2511-1\obj\Debug\_2511_1.Form1.resources
+K:\.NET\Winform\2511-1\2511-1\obj\Debug\_2511_1.Properties.Resources.resources
+K:\.NET\Winform\2511-1\2511-1\obj\Debug\2511-1.csproj.GenerateResource.cache
+K:\.NET\Winform\2511-1\2511-1\obj\Debug\2511-1.csproj.CoreCompileInputs.cache
+K:\.NET\Winform\2511-1\2511-1\obj\Debug\2511-1.exe
+K:\.NET\Winform\2511-1\2511-1\obj\Debug\2511-1.pdb
+K:\.NET\Winform\2511-1\2511-1\obj\Debug\2511-1.exe.config

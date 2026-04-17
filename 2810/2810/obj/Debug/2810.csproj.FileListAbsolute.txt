@@ -1,0 +1,11 @@
+K:\.NET\Winform\2810\2810\bin\Debug\2810.exe.config
+K:\.NET\Winform\2810\2810\bin\Debug\2810.exe
+K:\.NET\Winform\2810\2810\bin\Debug\2810.pdb
+K:\.NET\Winform\2810\2810\obj\Debug\2810.csproj.AssemblyReference.cache
+K:\.NET\Winform\2810\2810\obj\Debug\_2810.Form1.resources
+K:\.NET\Winform\2810\2810\obj\Debug\_2810.Properties.Resources.resources
+K:\.NET\Winform\2810\2810\obj\Debug\2810.csproj.GenerateResource.cache
+K:\.NET\Winform\2810\2810\obj\Debug\2810.csproj.CoreCompileInputs.cache
+K:\.NET\Winform\2810\2810\obj\Debug\2810.exe
+K:\.NET\Winform\2810\2810\obj\Debug\2810.pdb
+K:\.NET\Winform\2810\2810\obj\Debug\2810.exe.config

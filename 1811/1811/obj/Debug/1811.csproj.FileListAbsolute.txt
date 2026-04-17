@@ -1,0 +1,11 @@
+K:\.NET\Winform\1811\1811\bin\Debug\1811.exe.config
+K:\.NET\Winform\1811\1811\bin\Debug\1811.exe
+K:\.NET\Winform\1811\1811\bin\Debug\1811.pdb
+K:\.NET\Winform\1811\1811\obj\Debug\1811.csproj.AssemblyReference.cache
+K:\.NET\Winform\1811\1811\obj\Debug\_1811.mainForm.resources
+K:\.NET\Winform\1811\1811\obj\Debug\_1811.Properties.Resources.resources
+K:\.NET\Winform\1811\1811\obj\Debug\1811.csproj.GenerateResource.cache
+K:\.NET\Winform\1811\1811\obj\Debug\1811.csproj.CoreCompileInputs.cache
+K:\.NET\Winform\1811\1811\obj\Debug\1811.exe
+K:\.NET\Winform\1811\1811\obj\Debug\1811.pdb
+K:\.NET\Winform\1811\1811\obj\Debug\1811.exe.config
